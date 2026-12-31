@@ -21,7 +21,7 @@ Telegram-бот для записи клиентов на услуги за 4 ш
 
 ```bash
 # 1. Склонировать
-git clone https://github.com/твой_ник/booking-bot.git
+git clone https://github.com/Script1star/booking-bot.git
 cd booking-bot
 
 # 2. Создать окружение
